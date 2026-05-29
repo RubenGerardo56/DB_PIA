@@ -1,0 +1,9 @@
+# Ignorar archivo de credenciales secretas
+.env
+
+# Ignorar archivos temporales de Python y de la compilación del .exe
+__pycache__/
+build/
+dist/
+*.spec
+.venv/

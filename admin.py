@@ -397,7 +397,7 @@ class VentanaAdmin:
                 messagebox.showerror("Error", f"Error al registrar: {e}")
 
         
-        tk.Button(f, text="💾 GUARDAR EN BASE DE DATOS", bg="#2ecc71", fg="white", 
+        tk.Button(f, text="GUARDAR EN BASE DE DATOS", bg="#2ecc71", fg="white", 
                   font=("Arial", 10, "bold"), command=registrar, padx=20).grid(row=4, column=0, columnspan=4, pady=15)
 
        
